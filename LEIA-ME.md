@@ -1,14 +1,15 @@
 # Desejado em Cenas (piloto, capítulo 1)
 
 Piloto: capítulo 1 "Deus conosco" de *O Desejado de Todas as Nações* (EGW, ID 1813) em cenas animadas, **100% em SVG** (sem imagens do Gemini), calmo, pouco texto, com link para o trecho exato.
-Pasta **separada** do Jesus em Cenas (que já está em produção). Nada daqui vai ao ar até o Paulo dizer "coloca em produção"; o site tem `noindex`.
+Pasta **separada** do Jesus em Cenas.
+**Em produção desde 06/12/2026** ("coloca em produção" dado pelo Paulo): https://paulorltenorio.github.io/desejado-em-cenas/ — repo `PauloRLTenorio/desejado-em-cenas` (`main`, Pages), **sem `noindex`**, cartão no hub `estudos-biblicos` (logo após o Jesus em Cenas; capa `capas/desejado-em-cenas.jpg`, print da cena 11).
 
 ## Estado (06/12/2026)
 - [x] Roteiro (`roteiro.md`) e estratégia (`ESTRATEGIA-SVG.md`)
 - [x] **Piloto completo: as 11 cenas do roteiro**, testadas no navegador (prints em vários instantes de cada laço, computador e celular em pé). Sem erros no console
 - [x] Som e voz desligados no começo; "Movimento calmo"; dica de toque (mãozinha + "Toque na cena")
-- [ ] **Paulo:** ver as cenas e dizer o que ajustar (ritmo, cores, personagens, o que assusta ou agrada)
-- [ ] Depois do "coloca em produção": repositório no GitHub + Pages, cartão em `../estudos-biblicos/estudos.json` (+ capa). Até lá, nada publicado
+- [x] Publicado (repo + Pages + cartão no hub), conferido no ar
+- [ ] **Paulo (1ª impressão):** gostou da história; achou o som de fundo "vento o tempo todo" (ambientes usam `vento()` em `js/som.js`; trocar por algo mais variado ou mais baixo quando ele pedir). Perguntou se dá para ter visual melhor (ver "Qualidade do visual" abaixo). Não mexer sem ele pedir
 
 ## Como abrir
 `ABRIR-OFFLINE.command` da pasta `../` e `http://localhost:8788/desejado-em-cenas/` (ou o cartão no `offline.html`). Abrir o `index.html` direto não funciona (módulos JS precisam de servidor).
@@ -29,7 +30,11 @@ Para conferir uma cena: `#3` no fim do endereço abre a cena 3. No console: `DEC
 - **O Pai** aparece só como luz (cenas 5 e 7), sem figura. **Escuridão** só noite e nuvens (cena 6). Jesus: túnica clara, manto terracota, rosto simples e sereno.
 - Cena 7: Jesus entrega cetro e coroa (eles somem da mão e aparecem no trono), o manto passa de roxo a simples e Ele desce em luz até a Terra. Cena 8: a luz vira chama de lamparina (minha imagem para "glória velada"). Cena 11 ficou numa só (Eu Sou → caminho → ponte de luz → flores → "Emanuel").
 - Legendas com minhas palavras; só a cena 7 cita "Eis aqui venho" (com link).
-- Não entrou no `estudos.json` (seria publicar); entrou só no `offline.html` e no `COMO-ABRIR-OFFLINE.txt` locais.
+- Também está no `offline.html` e no `COMO-ABRIR-OFFLINE.txt` locais.
+- Para rodar no navegador do app: `.claude/launch.json` (porta 8791; fora do git).
+
+## Qualidade do visual (conversa de 06/12/2026)
+SVG = desenho vetorial feito por código (formas e cores, sem pixels): leve, nítido em qualquer tela, anima peça por peça, mas fica no estilo "chapado". Caminhos para melhorar, se ele pedir: (1) SVG mais detalhado (sombras, texturas, mais camadas, rostos e mãos melhores); (2) misto: fundos pintados do Gemini + personagens em SVG animado; (3) personagens do Gemini cortados em peças (cabeça, braços) e animados como os de SVG; (4) vídeo de IA. Eu não gero imagens pintadas (não tenho gerador de imagens), só desenho por código.
 
 ## Regras
 - Não mexer no Jesus em Cenas (está no ar). Não versionar o texto do livro nem `_trabalho/`.
