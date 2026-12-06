@@ -3,7 +3,7 @@ import { h, linha, gradLinear, gradRadial } from '../anim.js';
 import { pessoa, vivo, tenda, chama, estrelas, COR } from '../figuras.js';
 
 export default {
-  id: 'tenda', amb: 'deserto', nota: 587,
+  id: 'tenda', amb: 'acampamento', nota: 587,
   texto: 'Jesus veio morar perto de nós, como quem arma a sua tenda ao lado da nossa.',
   ref: ['DTN 12.1', 88],
   montar(c) {

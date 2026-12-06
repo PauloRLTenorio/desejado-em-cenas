@@ -3,7 +3,7 @@ import { h, linha, gradLinear, gradRadial, desfoque } from '../anim.js';
 import { estrelas } from '../figuras.js';
 
 export default {
-  id: 'emanuel', amb: 'ceu', nota: 587,
+  id: 'emanuel', amb: 'estrelas', nota: 587,
   texto: 'Jesus tem um nome lindo: Emanuel, que quer dizer “Deus conosco”.',
   ref: ['DTN 9.1', 69],
   montar(c) {

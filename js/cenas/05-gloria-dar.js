@@ -3,7 +3,7 @@ import { h, linha, gradLinear, gradRadial } from '../anim.js';
 import { pessoa, jesus, vivo, flor, estrelas, COR } from '../figuras.js';
 
 export default {
-  id: 'gloria-dar', amb: 'ceu', nota: 784, laco: true,
+  id: 'gloria-dar', amb: 'louvor', nota: 784, laco: true,
   texto: 'Olhando para Jesus, vemos que Deus gosta de dar. A vida vem do Pai e volta a Ele em louvor.',
   ref: ['DTN 10.2', 76],
   montar(c) {

@@ -2,8 +2,8 @@
 // Antes do toque: pose 1 com movimento ambiente leve. Toque: a linha do tempo toca (8–14 s).
 // Cenas com laco:true repetem sem emenda; as outras param na última pose (novo toque repete, com um esmaecer suave).
 import { h, W, H, peca, aplicar, sorteio } from './anim.js';
-import { ligar, desligar, estaLigado, ambiente, sino } from './som.js';
-import CENAS from './cenas/index.js';
+import { ligar, desligar, estaLigado, ambiente, sino, nivel } from './som.js?v=3';
+import CENAS from './cenas/index.js?v=3';
 
 const LIVRO = 'https://m.egwwritings.org/pt/book/1813.2#';
 const $ = (s) => document.querySelector(s);
@@ -142,7 +142,7 @@ addEventListener('keydown', (e) => {
 });
 
 window.DEC = {
-  ir: (n) => ir(n - 1), tocar: () => cenaEl._tocar(), info: () => cenaEl._info(),
+  ir: (n) => ir(n - 1), nivel, tocar: () => cenaEl._tocar(), info: () => cenaEl._info(),
   congelar: (tl, t) => { congelado = tl == null ? null : { tl, t: t ?? tl }; },
 };
 const n0 = parseInt(location.hash.slice(1), 10);

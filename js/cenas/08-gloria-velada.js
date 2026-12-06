@@ -3,7 +3,7 @@ import { h, linha, gradLinear, gradRadial } from '../anim.js';
 import { pessoa, vivo, estrelas, chama, COR } from '../figuras.js';
 
 export default {
-  id: 'gloria-velada', amb: 'noiteMansa', nota: 523,
+  id: 'gloria-velada', amb: 'lamparina', nota: 523,
   texto: 'A glória de Jesus era forte demais para olharmos. Por isso Ele a cobriu, e veio de um jeito simples.',
   ref: ['DTN 11.4', 84],
   montar(c) {

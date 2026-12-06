@@ -3,7 +3,7 @@ import { h, linha, gradLinear, gradRadial, aplicar } from '../anim.js';
 import { pessoa, vivo, arvore, estrelas, COR } from '../figuras.js';
 
 export default {
-  id: 'anjos', amb: 'noite', nota: 659,
+  id: 'anjos', amb: 'anjos', nota: 659,
   texto: 'Os anjos gostam de dar: com paciência, trazem luz e cuidado a quem está cansado.',
   ref: ['DTN 10.1', 75],
   montar(c) {
