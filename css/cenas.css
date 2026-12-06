@@ -1,0 +1,47 @@
+/* Desejado em Cenas — baseado no css do Jesus em Cenas (mesmos botões, setas e dica de toque); a cena é um SVG. */
+:root{--creme:#f4efe4;--tinta:#2e2b45;--ouro:#f2c14e;--azul:#3d6fa6;--raio:18px}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;height:100dvh;background:var(--creme);color:var(--tinta);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow:hidden}
+.topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px}
+h1{margin:0;font-size:clamp(1.1rem,2.6vw,1.6rem)}
+h1 small{display:block;font-size:.72em;font-weight:400;opacity:.85}
+.controles{display:flex;flex-wrap:wrap;gap:8px}
+.ctl{display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 14px;border:3px solid var(--tinta);border-radius:999px;background:#fff;color:var(--tinta);font:inherit;font-size:.95rem;cursor:pointer}
+.ctl[aria-pressed="true"]{background:var(--ouro)}
+.ctl .ic{font-size:1.3rem}
+main{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center}
+.area{flex:1;min-height:0;width:100%;display:grid;place-items:center;padding:0 10px}
+#palco{position:relative;aspect-ratio:16/10;width:min(100%,calc((100dvh - 270px)*1.6));overflow:hidden;border-radius:var(--raio);border:4px solid var(--tinta);background:#1d2747;box-shadow:0 6px 18px #0003;touch-action:manipulation;cursor:pointer;user-select:none;-webkit-user-select:none}
+@media (max-aspect-ratio:1/1){#palco{aspect-ratio:5/4;width:min(100%,calc((100dvh - 300px)*1.25))}}
+.cena{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.cena.ativa{opacity:1;pointer-events:auto}
+.tela{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity .6s ease}
+.reinicio .tela{opacity:0}
+.legenda{width:100%;max-width:980px;padding:10px 16px 4px;text-align:center;min-height:5.2em}
+#texto{margin:0 0 6px;font-size:clamp(1.15rem,3vw,1.8rem);line-height:1.3;font-weight:600}
+#ref[hidden]{display:none}
+#ref{display:inline-block;padding:6px 14px;border-radius:999px;background:#fff;color:var(--azul);font-size:1rem;text-decoration:none;border:2px solid var(--azul)}
+.nav{display:flex;align-items:center;justify-content:center;gap:16px;padding:6px 10px calc(10px + env(safe-area-inset-bottom))}
+.seta{width:72px;height:64px;border-radius:32px;border:4px solid var(--tinta);background:var(--ouro);color:var(--tinta);font-size:1.7rem;cursor:pointer}
+.seta:disabled{opacity:.3;cursor:default}
+#pontos{display:flex;gap:10px}
+.ponto{width:16px;height:16px;border-radius:50%;border:3px solid var(--tinta);background:#fff;padding:0;cursor:pointer}
+.ponto.on{background:var(--tinta)}
+button:focus-visible,a:focus-visible,#palco:focus-visible{outline:4px solid #1b6fd1;outline-offset:3px}
+.calmo .cena,.calmo .tela{transition-duration:.2s!important}
+
+/* dica de toque (igual ao Jesus em Cenas) */
+.toque{position:absolute;right:7%;bottom:9%;z-index:70;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;opacity:0;animation:toque-entra .8s ease 1.6s forwards}
+@keyframes toque-entra{to{opacity:1}}
+.toque .mao{font-size:clamp(1.6rem,5.5vw,2.6rem);line-height:1;width:1.9em;height:1.9em;display:grid;place-items:center;border-radius:50%;background:#fff;border:3px solid var(--tinta);box-shadow:0 3px 8px #0005;animation:toque-mao 1.6s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes toque-mao{0%,100%{transform:translateY(0) scale(1)}45%{transform:translateY(-8px) scale(.94)}}
+.toque .anel{position:absolute;top:-6px;left:50%;width:4.4rem;height:4.4rem;margin-left:-2.2rem;border:4px solid #fff;border-radius:50%;box-shadow:0 0 0 2px #2e2b4588;opacity:0;animation:toque-anel 1.6s ease-out infinite}
+@keyframes toque-anel{0%,40%{transform:scale(.4);opacity:0}50%{opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.toque .rot{padding:3px 12px;border-radius:999px;background:#fff;border:3px solid var(--tinta);color:var(--tinta);font-weight:700;font-size:clamp(.8rem,2.4vw,1rem);white-space:nowrap}
+.calmo .toque .mao,.calmo .toque .anel{animation:none}
+.calmo .toque .anel{display:none}
+@media (prefers-reduced-motion:reduce){.toque .mao,.toque .anel{animation:none}.toque .anel{display:none}}
+
+/* celular (no fim, para valer sobre as regras acima) */
+@media (max-width:640px){.seta{width:52px;height:52px;font-size:1.4rem;border-width:3px}#pontos{gap:5px}.nav{gap:10px}.ponto{width:11px;height:11px;border-width:2px}.topo{padding:6px 10px}.controles{gap:6px;width:100%}.ctl{flex:1;justify-content:center;padding:4px 8px;min-height:46px;font-size:.74rem;gap:5px;text-align:left;line-height:1.1}.ctl .ic{font-size:1.2rem}.legenda{padding-top:6px}}
